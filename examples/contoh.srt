@@ -1,0 +1,28 @@
+1
+00:00:00,110 --> 00:00:02,810
+Halo, ayo belajar warna
+
+2
+00:00:02,810 --> 00:00:05,410
+barang kiko, siap? Ini
+
+3
+00:00:05,410 --> 00:00:08,250
+apel, apel warnanya apa?
+
+4
+00:00:09,250 --> 00:00:12,110
+Merah, apel warna merah,
+
+5
+00:00:12,390 --> 00:00:14,810
+pintar. Ini jeruk,
+
+6
+00:00:15,230 --> 00:00:16,930
+jeruk warnanya apa?
+
+7
+00:00:18,190 --> 00:00:19,970
+Orangnya, jeruk warna merah.
+

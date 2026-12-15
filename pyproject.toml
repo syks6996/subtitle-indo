@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "subtitle-indo"
+version = "0.1.0"
+description = "Automatic Indonesian subtitles, local and offline. SRT plus karaoke ASS plus burned-in MP4 for Shorts."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = ["faster-whisper>=1.0", "av>=12,<14"]
+
+[project.scripts]
+subtitle-indo = "subtitle_indo.cli:main"
+
+[tool.setuptools]
+packages = ["subtitle_indo"]

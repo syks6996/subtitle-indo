@@ -1,0 +1,21 @@
+[Script Info]
+Title: subtitle-indo karaoke
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial,84,&H0000FFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,2,2,60,60,420,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.11,0:00:02.81,Karaoke,,0,0,0,,{\k58}Halo, {\k120}ayo {\k48}belajar {\k44}warna
+Dialogue: 0,0:00:02.81,0:00:05.41,Karaoke,,0,0,0,,{\k40}barang {\k52}kiko, {\k80}siap? {\k88}Ini
+Dialogue: 0,0:00:05.41,0:00:08.25,Karaoke,,0,0,0,,{\k64}apel, {\k120}apel {\k66}warnanya {\k34}apa?
+Dialogue: 0,0:00:09.25,0:00:12.11,Karaoke,,0,0,0,,{\k92}Merah, {\k84}apel {\k44}warna {\k66}merah,
+Dialogue: 0,0:00:12.39,0:00:14.81,Karaoke,,0,0,0,,{\k52}pintar. {\k116}Ini {\k74}jeruk,
+Dialogue: 0,0:00:15.23,0:00:16.93,Karaoke,,0,0,0,,{\k68}jeruk {\k72}warnanya {\k30}apa?
+Dialogue: 0,0:00:18.19,0:00:19.97,Karaoke,,0,0,0,,{\k68}Orangnya, {\k98}jeruk {\k12}warna {\k1}merah.
